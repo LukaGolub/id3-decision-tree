@@ -78,6 +78,4 @@ rain,mild,high,yes
 - **Stopping conditions**, checked in order: empty subset → predict the parent's majority class; no features left or all examples share a class → predict that class; max depth reached → predict the current node's majority class.
 - **Unseen split values at prediction time** fall back to the node's stored majority class rather than failing.
 
-## License
 
-Feel free to use, modify, and distribute this project. Consider adding an explicit license file (e.g. MIT) if you plan to share it publicly.
